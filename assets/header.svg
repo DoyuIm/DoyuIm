@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title desc">
+<title id="title">Doyu Lim — AI &amp; Data Engineering</title><desc id="desc">Monochrome editorial typography with a subtle schematic line illustration.</desc>
+<rect width="1120" height="248" fill="#151719"/>
+<path d="M32 24H1088M32 224H1088" stroke="#3d4247"/>
+<g fill="none" stroke="#50575c" opacity=".65">
+<path d="M918 43H1047V85H1088M918 43V105H862V177H1004V224M862 177H810V137H758M1004 177H1061V130H1088M918 105H968V143H1004V177"/>
+<circle cx="918" cy="43" r="3" fill="#c1c9cc"/><circle cx="862" cy="177" r="3" fill="#c1c9cc"/><circle cx="1004" cy="177" r="3" fill="#c1c9cc"/><circle cx="758" cy="137" r="3" fill="#c1c9cc"/>
+</g>
+<text x="36" y="54" font-family="Arial, sans-serif" font-size="13" letter-spacing="3.8" fill="#a0a8af">PROFILE / SELECTED WORK</text>
+<text x="32" y="138" font-family="Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-2" fill="#f2f2ef">DOYU LIM.</text>
+<text x="36" y="179" font-family="Arial, sans-serif" font-size="22" letter-spacing="3" fill="#c3c9cd">AI &amp; DATA ENGINEERING</text>
+<text x="36" y="211" font-family="monospace" font-size="12" letter-spacing="1.2" fill="#9aa1a5">DATA QUALITY / LLM SYSTEMS / EVALUATION</text>
+</svg>
